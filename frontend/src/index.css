@@ -1,0 +1,21 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap');
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  * { box-sizing: border-box; }
+  body {
+    @apply bg-ink-50 text-ink-900 antialiased;
+    font-family: 'Inter', system-ui, sans-serif;
+  }
+  ::-webkit-scrollbar { width: 6px; height: 6px; }
+  ::-webkit-scrollbar-track { @apply bg-transparent; }
+  ::-webkit-scrollbar-thumb { @apply bg-ink-200 rounded-full; }
+}
+
+@layer utilities {
+  .glass { backdrop-filter: blur(12px); background: rgba(255,255,255,0.08); }
+  .msg-bubble-user { @apply bg-signal-600 text-white rounded-2xl rounded-br-sm px-4 py-3 max-w-[78%] text-sm leading-relaxed; }
+  .msg-bubble-agent { @apply bg-white border border-ink-100 text-ink-900 rounded-2xl rounded-bl-sm px-4 py-3 max-w-[78%] text-sm leading-relaxed shadow-sm; }
+}
