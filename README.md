@@ -247,8 +247,8 @@ const MODEL_SMART = 'accounts/fireworks/models/your-model-here';
 **Frontend on Vercel**
 - Root Dir: `frontend`
 - Framework: Vite
-- Env: VITE_API_BASE=https://your-backend.onrender.com/api
-- Env: VITE_WS_URL=wss://your-backend.onrender.com/voice
+- Env: VITE_API_BASE=https://backend.onrender.com/api
+- Env: VITE_WS_URL=wss://backend.onrender.com/voice
 
 ### AMD Developer Cloud
 
